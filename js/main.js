@@ -50,12 +50,24 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.target === modal) closeModal();
   });
 
-  // Клик по фото в галерее
+  // Закрытие модального окна по клавише Escape
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.classList.contains("open")) {
+      closeModal();
+    }
+  });
+
+  // Клик по фото в галерее (открытие в высоком разрешении)
+  // Клик по фото в галерее (открытие в высоком разрешении)
   document.querySelectorAll(".gallery-item").forEach((img) => {
     img.addEventListener("click", () => {
-      openModal(
-        `<img src="${img.src}" alt="${img.alt}" style="border-radius: 12px; width: 100%;">`,
-      );
+      const fullSizeSrc = img.src.replace("w=600", "w=1200");
+      openModal(`
+      <div style="padding: 24px 28px 16px; max-width: 400px;">
+        <h3 style="font-size: 1.8rem; margin-bottom: 10px;">Столик забронирован!</h3>
+        <p style="color: #7A6862;">Спасибо, <strong>${name}</strong>! Ждём вас (${guests}) ${date}. Мы отправили подтверждение по SMS.</p>
+      </div>
+    `);
     });
   });
 
