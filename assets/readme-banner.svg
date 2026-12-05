@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+    <defs>
+        <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FDF8F5" />
+            <stop offset="100%" stop-color="#F5EBE0" />
+        </linearGradient>
+    </defs>
+    <rect width="1200" height="300" rx="24" fill="url(#bg)" />
+    <circle cx="1050" cy="150" r="180" fill="#E3D5CA" opacity="0.4" />
+    <circle cx="150" cy="260" r="120" fill="#C98A7B" opacity="0.15" />
+
+    <!-- Иконка чашки -->
+    <g transform="translate(140, 85) scale(1.8)">
+        <path d="M18 24h24v14a12 12 0 0 1-24 0V24z" fill="#C98A7B" />
+        <path d="M42 27h4a5 5 0 0 1 0 10h-4" fill="none" stroke="#C98A7B" stroke-width="4" />
+        <path d="M24 16c0-3 3-3 3-6M32 16c0-3 3-3 3-6" fill="none" stroke="#7A6862" stroke-width="3"
+            stroke-linecap="round" />
+    </g>
+
+    <text x="290" y="145" font-family="Georgia, serif" font-size="56" font-weight="bold"
+        fill="#3E2F2B">Миндаль &amp; Корица
+    </text>
+    <text x="292" y="195" font-family="Arial, sans-serif" font-size="24" fill="#7A6862">Адаптивный
+        веб-сайт уютной кофейни-пекарни в пастельных тонах</text>
+</svg>
