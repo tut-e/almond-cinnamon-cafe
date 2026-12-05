@@ -21,6 +21,10 @@ html {
   scroll-behavior: smooth;
 }
 
+body.no-scroll {
+  overflow: hidden;
+}
+
 body {
   font-family: "Nunito", sans-serif;
   background-color: var(--bg-main);

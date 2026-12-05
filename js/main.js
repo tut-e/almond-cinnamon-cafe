@@ -39,10 +39,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const openModal = (htmlContent) => {
     modalBody.innerHTML = htmlContent;
     modal.classList.add("open");
+    document.body.classList.add("no-scroll");
   };
 
   const closeModal = () => {
     modal.classList.remove("open");
+    document.body.classList.remove("no-scroll");
   };
 
   modalClose.addEventListener("click", closeModal);
