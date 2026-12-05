@@ -57,17 +57,13 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // Клик по фото в галерее (открытие в высоком разрешении)
-  // Клик по фото в галерее (открытие в высоком разрешении)
+  // Клик по фото в галерее (открытие в высоком разрешении с сохранением пропорций)
   document.querySelectorAll(".gallery-item").forEach((img) => {
     img.addEventListener("click", () => {
       const fullSizeSrc = img.src.replace("w=600", "w=1200");
-      openModal(`
-      <div style="padding: 24px 28px 16px; max-width: 400px;">
-        <h3 style="font-size: 1.8rem; margin-bottom: 10px;">Столик забронирован!</h3>
-        <p style="color: #7A6862;">Спасибо, <strong>${name}</strong>! Ждём вас (${guests}) ${date}. Мы отправили подтверждение по SMS.</p>
-      </div>
-    `);
+      openModal(
+        `<img src="${fullSizeSrc}" alt="${img.alt}" style="border-radius: 12px; width: auto; max-width: 100%; max-height: 78vh; display: block;">`,
+      );
     });
   });
 
@@ -76,12 +72,15 @@ document.addEventListener("DOMContentLoaded", () => {
   bookingForm.addEventListener("submit", (e) => {
     e.preventDefault();
     const name = document.getElementById("name").value;
-    const date = document.getElementById("date").value;
+    const rawDate = document.getElementById("date").value;
+    const formattedDate = rawDate.split("-").reverse().join(".");
     const guests = document.getElementById("guests").value;
 
     openModal(`
-      <h3 style="font-size: 1.8rem; margin-bottom: 10px;">Столик забронирован!</h3>
-      <p style="color: #7A6862;">Спасибо, <strong>${name}</strong>! Ждём вас (${guests}) ${date}. Мы отправили подтверждение по SMS.</p>
+      <div class="modal__message">
+        <h3>Столик забронирован!</h3>
+        <p>Спасибо, <strong>${name}</strong>! Ждём вас (${guests}) <strong>${formattedDate}</strong>. Мы отправили подтверждение по SMS.</p>
+      </div>
     `);
     bookingForm.reset();
   });
