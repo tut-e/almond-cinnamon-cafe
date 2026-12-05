@@ -168,7 +168,7 @@
             Нажмите на фото, чтобы рассмотреть детали
           </p>
 
-          <div class="gallery-grid">
+          <div class="gallery-grid" id="galleryGrid">
             <img
               src="assets/images/coffee-shop.jpg"
               alt="Светлый интерьер кофейни"
@@ -189,6 +189,23 @@
               alt="Утренний завтрак"
               class="gallery-item"
             />
+          </div>
+          <div class="gallery-controls">
+            <button
+              class="gallery-arrow"
+              id="galleryPrev"
+              aria-label="Предыдущее фото"
+            >
+              &#10094;
+            </button>
+            <div class="gallery-dots" id="galleryDots"></div>
+            <button
+              class="gallery-arrow"
+              id="galleryNext"
+              aria-label="Следующее фото"
+            >
+              &#10095;
+            </button>
           </div>
         </div>
       </section>

@@ -548,3 +548,91 @@ select:focus {
     font-size: 1.35rem;
   }
 }
+
+/* На десктопе панель управления каруселью скрыта */
+.gallery-controls {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    display: flex !important;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 12px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .gallery-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .gallery-item {
+    flex: 0 0 85%;
+    width: 85%;
+    scroll-snap-align: center;
+    aspect-ratio: 4 / 3;
+  }
+
+  /* Нижняя панель навигации: стрелка — точки — стрелка */
+  .gallery-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 16px;
+  }
+
+  .gallery-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--secondary);
+    background-color: var(--surface);
+    color: var(--text-dark);
+    font-size: 1rem;
+    cursor: pointer;
+    transition:
+      background-color 0.2s,
+      color 0.2s,
+      border-color 0.2s;
+  }
+
+  .gallery-arrow:hover,
+  .gallery-arrow:active {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+
+  .gallery-dots {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .gallery-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: var(--secondary);
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition:
+      background-color 0.25s,
+      transform 0.25s;
+  }
+
+  .gallery-dot.active {
+    background-color: var(--primary);
+    transform: scale(1.1);
+  }
+}
