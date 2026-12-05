@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Миндаль и Корица — Уютная кофейня-пекарня</title>
+
+    <!-- SEO и Open Graph -->
+    <meta
+      name="description"
+      content="Спешелти кофе, свежая ремесленная выпечка и уютная атмосфера в центре города."
+    />
+    <meta property="og:title" content="Миндаль и Корица — Кофейня-пекарня" />
+    <meta
+      property="og:description"
+      content="Забронируйте столик или закажите любимый кофе с собой."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/og-banner.png" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Шапка -->
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#" class="logo">Миндаль & Корица</a>
+
+        <nav class="nav" id="nav">
+          <ul class="nav__list">
+            <li><a href="#about" class="nav__link">О нас</a></li>
+            <li><a href="#menu" class="nav__link">Меню и цены</a></li>
+            <li><a href="#gallery" class="nav__link">Галерея</a></li>
+            <li><a href="#contacts" class="nav__link">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <a href="#booking" class="btn btn--small header__btn">Бронь столика</a>
+
+        <button class="burger" id="burger" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero" id="about">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge">Свежая обжарка каждый день</span>
+          <h1 class="hero__title">Тепло в каждой чашке и хруст круассана</h1>
+          <p class="hero__text">
+            Уютное пространство с пастельным интерьером, авторским кофе и
+            десертами без лишнего сахара.
+          </p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn">Забронировать столик</a>
+            <a href="#menu" class="btn btn--outline">Смотреть меню</a>
+          </div>
+        </div>
+        <div class="hero__image">
+          <img src="https://unsplash.com" alt="Чашка латте с рисунком" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Услуги и цены (Меню) -->
+    <section class="section section--alt" id="menu">
+      <div class="container">
+        <h2 class="section__title">Меню и цены</h2>
+        <p class="section__subtitle">
+          Готовим на 100% арабике и фермерском или растительном молоке
+        </p>
+
+        <div class="menu-filters">
+          <button class="filter-btn active" data-category="all">
+            Всё меню
+          </button>
+          <button class="filter-btn" data-category="coffee">Кофе</button>
+          <button class="filter-btn" data-category="bakery">Выпечка</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-card__header">
+              <h3>Миндальный раф</h3>
+              <span class="price">320 ₽</span>
+            </div>
+            <p>
+              Нежный сливочный кофе с натуральной миндальной пастой и щепоткой
+              корицы (300 мл).
+            </p>
+          </article>
+
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-card__header">
+              <h3>Капучино классик</h3>
+              <span class="price">240 ₽</span>
+            </div>
+            <p>
+              Сбалансированный эспрессо с шелковистой молочной пенкой (250 мл).
+            </p>
+          </article>
+
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-card__header">
+              <h3>Матча латте</h3>
+              <span class="price">310 ₽</span>
+            </div>
+            <p>
+              Церемониальный японский чай матча на кокосовом или овсяном молоке
+              (300 мл).
+            </p>
+          </article>
+
+          <article class="menu-card" data-category="bakery">
+            <div class="menu-card__header">
+              <h3>Фисташковый круассан</h3>
+              <span class="price">290 ₽</span>
+            </div>
+            <p>
+              Слоеное тесто на сливочном масле с нежным заварным кремом из
+              иранской фисташки.
+            </p>
+          </article>
+
+          <article class="menu-card" data-category="bakery">
+            <div class="menu-card__header">
+              <h3>Сырники с ягодами</h3>
+              <span class="price">350 ₽</span>
+            </div>
+            <p>
+              Подаются со сметанным муссом, свежей голубикой и соленой
+              карамелью.
+            </p>
+          </article>
+
+          <article class="menu-card" data-category="bakery">
+            <div class="menu-card__header">
+              <h3>Тарт «Лимон-меренга»</h3>
+              <span class="price">270 ₽</span>
+            </div>
+            <p>
+              Песочная корзинка с освежающим лимонным курдом и обожженной
+              меренгой.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <h2 class="section__title">Атмосфера кофейни</h2>
+        <p class="section__subtitle">
+          Нажмите на фото, чтобы рассмотреть детали
+        </p>
+
+        <div class="gallery-grid">
+          <img
+            src="https://unsplash.com"
+            alt="Светлый интерьер кофейни"
+            class="gallery-item"
+          />
+          <img
+            src="https://unsplash.com"
+            alt="Свежие круассаны на витрине"
+            class="gallery-item"
+          />
+          <img
+            src="https://unsplash.com"
+            alt="Процесс приготовления кофе"
+            class="gallery-item"
+          />
+          <img
+            src="https://unsplash.com"
+            alt="Утренний завтрак"
+            class="gallery-item"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Форма записи (Бронирование) -->
+    <section class="section section--alt" id="booking">
+      <div class="container booking__inner">
+        <div class="booking__info">
+          <h2 class="section__title">Забронировать столик</h2>
+          <p>
+            Планируете встречу с друзьями или спокойную работу за ноутбуком?
+            Оставьте заявку, и мы подготовим для вас лучший столик у окна.
+          </p>
+        </div>
+
+        <form class="form" id="bookingForm">
+          <div class="form__group">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" placeholder="Анна" required />
+          </div>
+          <div class="form__group">
+            <label for="phone">Телефон</label>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="+7 (999) 000-00-00"
+              required
+            />
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="date">Дата</label>
+              <input type="date" id="date" required />
+            </div>
+            <div class="form__group">
+              <label for="guests">Гостей</label>
+              <select id="guests">
+                <option value="1">1 гость</option>
+                <option value="2" selected>2 гостя</option>
+                <option value="3-4">3–4 гостя</option>
+                <option value="5+">Компания 5+</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--full">Подтвердить бронь</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <footer class="footer" id="contacts">
+      <div class="container footer__grid">
+        <div>
+          <a href="#" class="logo">Миндаль & Корица</a>
+          <p class="footer__desc">
+            Ваша любимая точка притяжения в городе. Pet-friendly пространство.
+          </p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>ул. Спасская, д. 15</p>
+          <p><a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+          <p>Ежедневно с 08:00 до 22:00</p>
+        </div>
+        <div>
+          <h4>Мы в соцсетях</h4>
+          <div class="socials">
+            <a href="#">Telegram</a>
+            <a href="#">ВКонтакте</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <p>© 2026 Миндаль & Корица</p>
+      </div>
+    </footer>
+
+    <!-- Модальное окно для галереи и уведомлений -->
+    <div class="modal" id="modal">
+      <div class="modal__content">
+        <button class="modal__close" id="modalClose">&times;</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
